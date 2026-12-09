@@ -160,6 +160,23 @@ RTSP client.
 VIOFO, A229, and related names are trademarks of their owner; this project is not affiliated with
 or endorsed by VIOFO.
 
+## Disclaimer
+
+- **Not affiliated.** This is an independent, unofficial project. I am not affiliated with,
+  endorsed by, or sponsored by VIOFO or any other company, product, or project named here
+  (including Novatek, the authors of NTKFWinfo, go2rtc, zig, or any other tool). All trademarks,
+  product names, and firmware belong to their respective owners.
+- **At your own risk.** Everything here is provided for educational and interoperability purposes
+  only, with no warranty of any kind. Reverse-engineering and running unofficial code on your
+  camera can stop it recording, hang it, void your warranty, or — in the firmware-flash section —
+  permanently brick it. You are solely responsible for anything you do with this information, and
+  for complying with the laws and regulations that apply to you. If you are not comfortable with
+  that, don't do it.
+- **Free and non-commercial.** This project is free, open, and non-commercial. It is shared to
+  help other owners get more out of hardware they already own. It is not for sale, carries no
+  warranty or support obligation, and nothing here should be sold or passed off as an official
+  VIOFO capability.
+
 ## No binaries here
 
 This repo contains **no VIOFO firmware and no `cardv` binary** (stock or patched) — `cardv` is
