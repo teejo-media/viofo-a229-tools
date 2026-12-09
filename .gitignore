@@ -1,0 +1,14 @@
+# Never commit VIOFO's firmware or app binary (copyright) or your extractions of it
+*.bin
+cardv
+cardv.*
+*.MP4
+*.265
+*.264
+
+# Build output
+hdtail
+*.o
+
+# OS cruft
+.DS_Store
